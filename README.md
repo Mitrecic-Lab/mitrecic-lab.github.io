@@ -1,11 +1,27 @@
-# Allan Lab Website
+Mitrecic Lab Website
 
-This is the website of our academic research group at Leiden University.
+This repository contains the website of the Laboratory for Stem Cells (Mitrecic Lab) at the Croatian Institute for Brain Research, School of Medicine, University of Zagreb, Croatia.
 
-This website is powered by Jekyll and some Bootstrap, Bootwatch. We tried to make it simple yet adaptable, so that it is easy for you to use it as a template. Plese feel free to copy and modify for your own purposes.  You don't have to link to us or mention us (but of course we appreciate it).
+Website
 
-Go to *aboutwebsite.md*  to learn how to copy and modidy this page for your purpose. 
+https://mitrecic-lab.github.io
 
+About
 
-Copyright Allan Lab. Code released under the MIT License.
+This website presents our research, team members, scientific publications, ongoing projects, and laboratory news.
 
+Technical information
+
+The website is built with Jekyll, Bootstrap, and Bootswatch and hosted using GitHub Pages.
+
+The website is maintained by members of the Mitrecic Lab.
+
+Acknowledgments
+
+This website is adapted from the Allan Lab website template.
+
+License
+
+The original website template was developed by the Allan Lab and released under the MIT License.
+
+Copyright © Mitrecic Lab. All rights reserved for original laboratory content.
