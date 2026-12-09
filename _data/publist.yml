@@ -1,483 +1,889 @@
-- title: "Equivalence of pseudogap and pairing energy in a cuprate high-temperature superconductor"
-  image: BSCCO_pseudogap_pairs.png
-  description: What is the pseudogap and what is the relation between pseudogap and superconductivity? This is one of the most discussed issue in quantum matter over the last three decades. We report a direct evidence for equivalence of pseudogap and onset energy for electron pairing with our new electron pair microscope.
-  authors: Jiasen Niu* & Maialen Ortego Larrazabal*, Thomas Gozlinski, Yudai Sato, Koen M. Bastiaans, Tjerk Benschop, Jian-Feng Ge, Yaroslav M. Blanter, Genda Gu, Ingmar Swart, Milan P. Allan
+- title: Abnormal neuronal and synaptic morphology in Down syndrome brains reproduces in human isogenic cellular models
+  image: ''
+  description: ''
+  authors: Plećaš A, Gough G, Grčević D, Jackowiak H, Skieresz-Szewczyk K, Horaček M, Šimunić I, Krsnik Ž, Mitrečić D, Murray
+    A, Nižetić D, Alić I.
   link:
-    url: https://www.science.org/doi/10.1126/science.adt3444
-    display: Science 394, 682 (2026)
-  highlight: 1
-  news1: <a style="color:#FF0000" href="https://arstechnica.com/science/2026/11/physicists-listened-to-electrical-noise-to-crack-a-superconductor-mystery/">'Physicists listened to electrical noise to crack a superconductor mystery' by Jacek Krywko in Ars Technica</a><br /><a style="color:#FF0000" href="https://www.science.org/doi/10.1126/science.aem6813">Perspective 'The power of noise' by Dirk Morr in Science</a>
-  news2: See [LMU Physics](https://www.physik.lmu.de/en/latest-news/news-overview/news/new-research-offers-hope-for-room-temperature-superconductivity-c4d92137.html), [MCQST](https://www.mcqst.de/news-and-events/news/new-research-offers-hope-for-room-temperature-superconductivity.html), [Utrecht University](https://www.uu.nl/en/news/new-research-offers-hope-for-room-temperature-superconductivity), [phys.org](https://phys.org/news/2026-11-paired-electron-pairing-room-temperature.html), [EurekAlert](https://www.eurekalert.org/news-releases/1150846), [ingenieur.de](https://www.ingenieur.de/strom-ohne-widerstand-forscher-loesen-teil-eines-grossen-physikraetsels-b034dc02-8dff-4dda-be78-4de1e16039a4/) (German).
-
-- title: "Transparency-controlled multiple charge transfer in superconducting junctions with local shot-noise scanning tunneling spectroscopy"
-  image: MAR_noise.png
-  description: We perform a single-channel shot-noise measurements on Pb(111) with tunable transparency and observe that shot noise of Andreev reflections and multiple Andreev reflections evolves as transparency increases. We achieve, for the first time, to obtain multiple effective charge on the atomic scale with noise-scanning tunneling microscopy.  
-  authors: Y Sato, MO Larrazabal, J-F Ge, I Swart, D Cho, W Belzig, JC Cuevas, MP Allan, J Niu
-  link:
-    url: https://journals.aps.org/prb/abstract/10.1103/81fz-49c6
-    display: Phys. Rev. B 114, 204508 (2026)
-  highlight: 1
-  
-
-- title: "Emergent network of Josephson junctions in a kagome superconductor"
-  image:
-  description:
-  authors: Tycho J. Blom, Matthijs Rog, Marieke Altena, Andrea N. Capa Salinas, Jinwon Lee, Reinier Q. Regter, Luc J. Wigbout, Stephen D. Wilson, Milan P. Allan, Chuan Li, Kaveh Lahabi
-  link:
-    url: https://pubs.acs.org/doi/10.1021/acs.nanolett.5c05587
-    display: Nano Lett. (2026)
+    url: https://doi.org/10.1038/s41419-026-08956-y
+    display: 'Cell Death Dis. 2026 Jun 10;17(1):730. doi: 10.1038/s41419-026-08956-y.'
   highlight: 0
-
-- title: "Cryogenic geometric anti-spring vibration isolation system"
-  image: GAS.png
-  description: Low temperature and low vibration levels are key for scanning probe microscopy, large-mass quantum mechanics, and gravitational wave detection. Here we develop and present a new cryogenic GAS system to achieve such environments. 
-  authors: L. Feenstra, S. Dominguez-Calderon, K. van Oosten, H. S. M. Bohemen, T. Benschop, M. Brinkman, M. Li, E. Hennes, R. Cornelissen, B. J. Hensen, A. Bertolini, M. P. Allan
+  news1: ''
+  news2: ''
+  year: 2026
+  pmid: '42270579'
+- title: Mild hypothermia enhances regenerative gene expression in late-stage neural precursors
+  image: ''
+  description: ''
+  authors: Mitrečić LD, Park EE, El-Hajj A, Mitrečić D.
   link:
-    url: https://iopscience.iop.org/article/10.1088/1361-6501/ae5404
-    display: Meas. Sci. Technol. 37, 135001 (2026)
-  highlight: 1
-
-- title: "Cryogenic amplifier with high sensitivity and stability for noise-STM"
-  image:
-  description:
-  authors: Maialen Ortego Larrazabal, Jiasen Niu, Jian-Feng Ge, Yudai Sato, Jan P. Cuperus, Tjerk Benschop, Koen M. Bastiaans, Amber Mozes, Ingmar Swart, Milan P. Allan
-  link:
-    url: https://pubs.aip.org/aip/rsi/article/97/2/023701/3378492
-    display: Rev. Sci. Instrum. 97, 023701 (2026)
+    url: https://doi.org/10.3892/mi.2025.252
+    display: 'Med Int (Lond). 2025 Jul 16;5(5):53. doi: 10.3892/mi.2025.252. eCollection 2025 Sep-Oct.'
   highlight: 0
-
-- title: "Tapping-mode SQUID-on-tip Microscopy with Proximity Josephson Junctions"
-  image: SQUIDGAME.png
-  description: We measure non-equilibrium properties such as current and dissipation, and their relation to structure, which a novel SQUID-AFM. Collaboration with the [Lahabi Lab](https://www.lahabilab.com), led by Matthijs Rog.
-  authors: Matthijs Rog, Tycho J. Blom, Daan B. Boltje, Jimi D. de Haan, Remko Fermin, Jiasen Niu, Yasmin C. Doedes, Milan P. Allan, Kaveh Lahabi
+  news1: ''
+  news2: ''
+  year: 2025
+  pmid: '40747152'
+- title: 'A multi-analyte liquid biopsy approach for nonseminomatous testicular germ cell tumors: combining cfDNA and N-glycan
+    analysis in blood and seminal plasma'
+  image: ''
+  description: ''
+  authors: Krasic J, Soic D, Abramovic LS, Kolosnjaj I, Tomic M, Vrtaric A, Oguic SK, Gelo N, Bojanac AK, Jezek D, Mitrecic
+    D, Ulamec M, Kulis T, Gornik O, Sincic N.
   link:
-    url: https://pubs.acs.org/doi/10.1021/acs.nanolett.5c04571
-    display: Nano Lett. 26, 1608 (2026)
-  highlight: 1
-
-- title: "Going Dutch: Jan Zaanen and the strange metals consortium"
-  image:
-  description:
-  authors: MP Allan, MS Golden, NE Hussey, K Schalm, HTC Stoof, E van Heumen
-  link:
-    url: https://www.sciencedirect.com/science/article/pii/S0921453425000991
-    display: Physica C 635, 1354746 (2025)
+    url: https://doi.org/10.1186/s12935-025-03887-8
+    display: 'Cancer Cell Int. 2025 Jul 11;25(1):257. doi: 10.1186/s12935-025-03887-8.'
   highlight: 0
-
-- title: "Signatures of Amorphous Shiba State in FeTe0.55Se0.45"
-  image: shiba_cover.jpg
-  description: Can superconducting coherence peaks form impurity-like ring patterns? And how can such features appear across the entire surface?  We suggest an an amorphous Shiba state located outside the superconducting gap – a Shiba liquid.
-  authors: Jinwon Lee* & Sanghun Lee*, Andreas Kreisel, Jens Paaske, Brian M. Andersen, Koen M. Bastiaans, Damianos Chatzopoulosm Genda GuDoohee Cho, Milan P. Allan
+  news1: ''
+  news2: ''
+  year: 2025
+  pmid: '40646570'
+- title: 'Thy1-YFP: an effective tool for single cell tracing from neuronal progenitors to mature functionally active neurons'
+  image: ''
+  description: ''
+  authors: Plećaš A, Kapuralin K, Grandverger L, Mitrečić D, Alić I.
   link:
-    url: https://pubs.acs.org/doi/full/10.1021/acs.nanolett.4c05650
-    display: Nano Lett. 25, 4227 (2025)
-  highlight: 1
-
-- title: "Self-supervised learning for denoising quasiparticle interference data"
-  image:
-  description:
-  authors: Ilse S. Kuijf, Willem O. Tromp, Tjerk Benschop, Niño Philip Ramones, Miguel Antonio Sulangi, Evert P.L. van Nieuwenburg, Milan P. Allan
-  link:
-    url: https://journals.aps.org/prb/abstract/10.1103/PhysRevB.111.035136
-    display: Phys. Rev. B 111, 035136 (2025)
+    url: https://doi.org/10.1038/s41420-025-02297-z
+    display: 'Cell Death Discov. 2025 Jan 22;11(1):18. doi: 10.1038/s41420-025-02297-z.'
   highlight: 0
-
-- title: "Direct visualization of quasiparticle concentration around superconducting vortices"
-  image:
-  description:
-  authors: Jian-Feng Ge, Koen M. Bastiaans, Jiasen Niu, Tjerk Benschop, Maialen Ortego Larrazabal, Milan P. Allan
+  news1: ''
+  news2: ''
+  year: 2025
+  pmid: '39843432'
+- title: Transplantation of neural stem cells improves recovery of stroke-affected mice and induces cell-specific changes
+    in GSDMD and MLKL expression
+  image: ''
+  description: ''
+  authors: Lisjak D, Alić I, Šimunić I, Mitrečić D.
   link:
-    url: https://pubs.aip.org/aip/apl/article/125/25/252601/3326071
-    display: Appl. Phys. Lett. 125, 252601 (2024)
+    url: https://doi.org/10.3389/fnmol.2024.1439994
+    display: 'Front Mol Neurosci. 2024 Aug 15;17:1439994. doi: 10.3389/fnmol.2024.1439994. eCollection 2024.'
   highlight: 0
-
-- title: "Momentum-dependent scaling exponents of nodal self-energies measured in strange metal cuprates and modelled using semi-holography"
-  image:
-  description:
-  authors: S Smit, E Mauri, L Bawden, F Heringa, F Gerritsen, E van Heumen, YK Huang, T Kondo, T Takeuchi, NE Hussey, M Allan, TK Kim, C Cacho, A Krikun, K Schalm, HTC Stoof, MS Golden
+  news1: ''
+  news2: ''
+  year: 2024
+  pmid: '39210936'
+- title: Current status and new avenues of stem cell-based preclinical and therapeutic approaches in amyotrophic lateral sclerosis
+  image: ''
+  description: ''
+  authors: Mazzini L, De Marchi F, Buzanska L, Follenzi A, Glover JC, Gelati M, Lombardi I, Maioli M, Mesa-Herrera F, Mitrečić
+    D, Olgasi C, Pivoriūnas A, Sanchez-Pernaute R, Sgromo C, Zychowicz M, Vescovi A, Ferrari D.
   link:
-    url: https://www.nature.com/articles/s41467-024-48594-6
-    display: Nature Communications 15, 4581 (2024)
+    url: https://doi.org/10.1080/14712598.2024.2392307
+    display: 'Expert Opin Biol Ther. 2024 Sep;24(9):933-954. doi: 10.1080/14712598.2024.2392307. Epub 2024 Aug 23.'
   highlight: 0
-
-- title: "Why shot noise does not generally detect pairing in mesoscopic superconducting tunnel junctions"
-  image: ShotNoise.png
-  description: Can mesoscopic shot noise experiments show the doubling of the charge carriers in a superconductor? Turns out, it's complicated. We investigated this in several different samples, and made predictions as to what is necessary to make this work.
-  authors: Jiasen Niu, Koen M. Bastiaans, Jianfeng Ge, Ruchi Tomar, John Jesudasan, Pratap Raychaudhuri, Max Karrer, Reinhold Kleiner, Dieter Koelle, Arnaud Barbier, Eduard F.C. Driessen, Yaroslav M. Blanter, Milan P. Allan
+  news1: ''
+  news2: ''
+  year: 2024
+  pmid: '39162129'
+- title: 'Author Correction: Lusca: FIJI (ImageJ) based tool for automated morphological analysis of cellular and subcellular
+    structures'
+  image: ''
+  description: ''
+  authors: Šimunić I, Jagečić D, Isaković J, Dobrivojević Radmilović M, Mitrečić D.
   link:
-    url: https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.132.076001
-    display: Phys. Rev. Lett. 132, 076001 (Editors' Suggestion)
-  highlight: 1
-
-- title: "Single-electron charge transfer into putative Majorana and trivial modes in individual vortices"
-  image: imageaward_edited.png
-  description: Shot noise has been suggested for a long time as a tell-tale probe for Majorana bound states. We are the first to carry out local tunneling shot noise measurements on the putative vortex Majorana states.
-  authors: J-F Ge, KM Bastiaans, D Chatzopoulos, D Cho, WO Tromp, T Benschop, J Niu, G Gu, MP Allan
-  link:
-    url: https://www.nature.com/articles/s41467-023-39109-w
-    display: Nature Communications 14, 3341 (2023)
-  highlight: 1
-  news2: See [news item](https://www.universiteitleiden.nl/en/news/2023/06/new-method-to-find-majoranas-tested-for-the-first-time) by Michelle Willebrands
-
-- title: "Interplay of hidden orbital order and superconductivity in CeCoIn5"
-  image:
-  description:
-  authors: Weijiong Chen, Clara Neerup Breiø, Freek Massee, Milan P. Allan, Cedomir Petrovic, JC Séamus Davis, Peter J. Hirschfeld, Brian M. Andersen, Andreas Kreisel
-  link:
-    url: https://www.nature.com/articles/s41467-023-38760-7
-    display: Nature Communications 14, 2984 (2023)
+    url: https://doi.org/10.1038/s41598-024-59795-w
+    display: 'Sci Rep. 2024 Apr 19;14(1):9026. doi: 10.1038/s41598-024-59795-w.'
   highlight: 0
-
-- title: "Puddle formation, persistent gaps, and non-mean-field breakdown of superconductivity in overdoped (Pb,Bi)2Sr2CuO6+δ"
-  image: BSCCOgap.png
-  description: Why does cuprate superconductivity break down at a certain doping level? Using scanning tunneling spectroscopy we find that an emerging metallic matrix inside the superconducting state is responsible for the overall reduction of Tc and the superfluid density, while leaving the gapsize unchanged. The formation of the matrix is tied to a pair breaking process violating a core principle of mean-field theories.
-  authors: WO Tromp, T Benschop, J-F Ge, I Battisti, KM Bastiaans, D Chatzopoulos, A Vervloet, S Smit, E van Heumen, MS Golden, Y Huang, T Kondo, Y Yin, JE Hoffman, MA Sulangi, J Zaanen, MP Allan
+  news1: ''
+  news2: ''
+  year: 2024
+  pmid: '38641697'
+- title: 'Pulsating Extremely Low-Frequency Electromagnetic Fields Influence Differentiation of Mouse Neural Stem Cells towards
+    Astrocyte-like Phenotypes: In Vitro Pilot Study'
+  image: ''
+  description: ''
+  authors: Isaković J, Slatković F, Jagečić D, Petrović DJ, Mitrečić D.
   link:
-    url: https://www.nature.com/articles/s41563-023-01497-1
-    display: Nature Materials 22, 703 (2023)
-  highlight: 1
-  news1: See [News and Views](https://www.nature.com/articles/s41563-023-01552-x) by Yu He.
-
-- title: "Direct evidence for Cooper pairing without a spectral gap in a disordered superconductor above Tc"
-  image: Pairs3.png
-  description: We use our atomic-scale scanning tunneling noise setup on a disordered superconductor, and discover a state above TC that, much like an ordinary metal, has no (pseudo)gap, but carries charge via paired electrons.
-  authors: KM Bastiaans, D Chatzopoulos, J-F Ge, D Cho, WO Tromp, JM van Ruitenbeek, MH Fischer, PJ de Visser, DJ Thoen, EFC Driessen, TM Klapwijk, MP Allan
-  link:
-    url: https://www.science.org/doi/10.1126/science.abe3987
-    display: Science 374, 608 (2021)
-  highlight: 1
-  news1:   <a style="color:#FF0000" href="https://www.nature.com/articles/s41567-021-01468-w">Featured as 'Research Highlight' in Nature Physics by David Abergel</a>
-  news2: See [Physics World](https://physicsworld.com/a/cooper-pairs-spotted-above-critical-temperature-for-superconductivity/), [SRON news](https://www.sron.nl/news/5169-elektronparen-blijven-stabiel-boven-kritische-temperatuur-supergeleiding), [TU Delft news](https://www.tudelft.nl/en/2021/eemcs/inexplicably-stable-electron-pairs-without-superconductivity), [Leiden news](https://www.universiteitleiden.nl/en/news/2021/10/new-quantum-liquid-discovered).
-
-- title: "Imaging moiré deformation and dynamics in twisted bilayer graphene"
-  image: TBG_SL.png
-  description: Why is there so much variation in TBG devices? And are open devices more disordered than encapsulated ones? We introduce a new method to continuously map inhomogeneities of a moiré lattice and apply it to open-device TBG to show that twist angle variation is small over areas of hundreds of nm.
-  authors: TA de Jong, T Benschop, X Chen, EE Krasovskii, MJA de Dood, RM Tromp,  MP Allan, SJ van der Molen
-  link:
-    url: https://www.nature.com/articles/s41467-021-27646-1
-    display:  Nat Comm 13, 70 (2022)
+    url: https://doi.org/10.3390/ijms25074038
+    display: 'Int J Mol Sci. 2024 Apr 4;25(7):4038. doi: 10.3390/ijms25074038.'
   highlight: 0
-  news2:
-
-- title: "Measuring local moiré lattice heterogeneity of twisted bilayer graphene"
-  image: TBG_SL.png
-  description: Why is there so much variation in TBG devices? And are open devices more disordered than encapsulated ones? We introduce a new method to continuously map inhomogeneities of a moiré lattice and apply it to open-device TBG to show that twist angle variation is small over areas of hundreds of nm.
-  authors: T Benschop *, TA de Jong*, P Stepanov*, Xiaobo Lu, V Stalman, SJ van der Molen, DK Efetov, MP Allan
+  news1: ''
+  news2: ''
+  year: 2024
+  pmid: '38612847'
+- title: 'Lusca: FIJI (ImageJ) based tool for automated morphological analysis of cellular and subcellular structures'
+  image: ''
+  description: ''
+  authors: Šimunić I, Jagečić D, Isaković J, Dobrivojević Radmilović M, Mitrečić D.
   link:
-    url: https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.3.013153
-    display:  Phys. Rev. Research 3, 013153 (2021)
-  highlight: 1
-  news2: See also [Nat Comm with the group of van der Molen](https://arxiv.org/abs/2107.14716)
-
-- title: "Spatially dispersing Yu-Shiba-Rusinov states in the unconventional superconductor FeTe0.55Se0.45"
-  image: YSR.png
-  description: We report on a peculiar, spatially dispersing YSR state in Fe(Se,Te) that can be tuned by the tip.
-  authors: D Chatzopoulos, Doohee Cho, KM Bastiaans, GO Steffensen, D Bouwmeester, A Akbari, Genda Gu, J Paaske, BM Andersen, MP Allan
-  link:
-    url: https://www.nature.com/articles/s41467-020-20529-x
-    display:  Nature Communications 12, 298 (2021)
-  highlight: 1
-
-- title: "Multi-Atom Quasiparticle Scattering Interference for Superconductor Energy-Gap Symmetry Determination"
-  image: TBG_ARPES.png
-  description:
-  authors: R Sharma, A Kreisel, MA Sulangi, J Böker, A Kostin, MP Allan, H Eisaki, AE Böhmer, PC Canfield, I Eremin, JC Davis, PJ Hirschfeld, PO Sprau
-  link:
-    url: https://dx.doi.org/10.1038/s41535-020-00303-4
-    display: npj Quantum Materials 6, 7 (2021)
+    url: https://doi.org/10.1038/s41598-024-57650-6
+    display: 'Sci Rep. 2024 Mar 28;14(1):7383. doi: 10.1038/s41598-024-57650-6.'
   highlight: 0
-  news2:
-
-- title: "Observation of flat bands in twisted bilayer graphene"
-  image: TBG_ARPES.png
-  description: A first paper from the TBG collaboration is online, with beautiful data from the Baumberger group in Geneva, and great devices from the Efetov group at ICFO. We measured STM on the device.
-  authors: S Lisi*, X Lu*, T Benschop*, TA de Jong*, Petr S, JR Duran, F Margot, I Cucchi, E Cappelli, A Hunter, A Tamai, V Kandyba, A Giampietri, A Barinov, J Jobst, V Stalman, M Leeuwenhoek, K Watanabe, T Taniguchi, L Rademaker, SJ van der Molen, MP Allan, DK Efetov, F Baumberger
+  news1: ''
+  news2: ''
+  year: 2024
+  pmid: '38548809'
+- title: Is it enough just to demonstrate that the advanced therapy medicinal products do work or we would prefer to keep
+    walking on the Moon?
+  image: ''
+  description: ''
+  authors: Mitrečić D.
   link:
-    url: https://www.nature.com/articles/s41567-020-01041-x
-    display:  Nature Physics 17, 198 (2020)
-  highlight: 1
-  news2: News coverage by <a href="https://www.nrc.nl/nieuws/2020/09/28/slome-elektronen-maken-grafeen-supergeleidend-a4013840"> NRC </a>
-
-- title: "Direct comparison of ARPES, STM, and quantum oscillation data for band structure determination in Sr2RhO4"
-  image: Direct.png
-  authors: I Battisti, WO Tromp, S Riccò, RS Perry, AP Mackenzie, A Tamai, F Baumberger, MP Allan
-  description: We directly test the consistency of results from these three techniques by comparing data from the correlated metal Sr2RhO4. Using ARPES, STM, and quantum oscillations, we find good agreement for the Fermi surface topography and carrier effective masses. Hence, the apparent absence of such an agreement in other quantum materials, including the cuprates, suggests that the electronic states in these materials are of different, non-Fermi liquid-like nature. Collaboration with the groups of <a href='https://dqmp.unige.ch/baumberger/'>Baumberger</a>, <a href='https://www.london-nano.com/our-people/our-people-bios/robin-perry'>Perry</a>,  and <a href='https://www.mpg.de/6812374/chem_physik_fester_stoffe_mackenzie'>Mackenzie</a>.
-  link:
-    url: https://www.nature.com/articles/s41535-020-00292-4
-    display:  npj Quantum Materials 5, 91 (2020)
-  highlight: 1
-  news2:
-
-- title: "Fabrication of on-chip probes for double-tip scanning tunneling microscopy"
-  image: TBG_ARPES.png
-  authors: M Leeuwenhoek, F Groenewoud, K van Oosten, T Benschop, MP Allan, S Gröblacher
-  description:
-  link:
-    url: https://www.nature.com/articles/s41378-020-00209-y
-    display:  Microsyst. Nanoeng. 6, 99 (2020)
+    url: https://doi.org/10.1016/j.reth.2023.06.003
+    display: 'Regen Ther. 2023 Jun 12;24:74-77. doi: 10.1016/j.reth.2023.06.003. eCollection 2023 Dec.'
   highlight: 0
-  news2:
-
-- title: "Modeling Green's functions measurements with two-tip scanning tunneling microscopy"
-  image: TBG_ARPES.png
-  description: A first paper from the TBG collaboration is online, with beautiful data from the Baumberger group in Geneva, and great devices from the Efetov group at ICFO. We measured STM on the device.
-  authors: M Leeuwenhoek, S Gröblacher, MP Allan, YaM Blanter
+  news1: ''
+  news2: ''
+  year: 2023
+  pmid: '37868723'
+- title: 'Effect of Fetal Bovine Serum or Basic Fibroblast Growth Factor on Cell Survival and the Proliferation of Neural
+    Stem Cells: The Influence of Homocysteine Treatment'
+  image: ''
+  description: ''
+  authors: Petrović DJ, Jagečić D, Krasić J, Sinčić N, Mitrečić D.
   link:
-    url: https://journals.aps.org/prb/abstract/10.1103/PhysRevB.102.115416
-    display:  PRB 102, 115416 (2020)
+    url: https://doi.org/10.3390/ijms241814161
+    display: 'Int J Mol Sci. 2023 Sep 15;24(18):14161. doi: 10.3390/ijms241814161.'
   highlight: 0
-  news2:
-
-- title: "A strongly inhomogeneous superfluid in an iron-based superconductor"
-  image: STS_news.png
-  description: We succeeded in measuring the superfluid density with atomic resolution on an unconventional superconductor! In contrast to expectations for conventional superconductors, we find that the superfluid densisty is strongly inhomogeneous in FeTe0.55Se0.45.
-  authors: D Cho* & KM Bastiaans* & D Chatzopoulos*, GD Gu, MP Allan
+  news1: ''
+  news2: ''
+  year: 2023
+  pmid: '37762465'
+- title: Dose imbalance of DYRK1A kinase causes systemic progeroid status in Down syndrome by increasing the un-repaired DNA
+    damage and reducing LaminB1 levels
+  image: ''
+  description: ''
+  authors: Murray A, Gough G, Cindrić A, Vučković F, Koschut D, Borelli V, Petrović DJ, Bekavac A, Plećaš A, Hribljan V, Brunmeir
+    R, Jurić J, Pučić-Baković M, Slana A, Deriš H, Frkatović A, Groet J, O'Brien NL, Chen HY, Yeap YJ, Delom F, Havlicek S,
+    Gammon L, Hamburg S, Startin C, D'Souza H, Mitrečić D, Kero M, Odak L, Krušlin B, Krsnik Ž, Kostović I, Foo JN, Loh YH,
+    Dunn NR, de la Luna S, Spector T, Barišić I, Thomas MSC, Strydom A, Franceschi C, Lauc G, Krištić J, Alić I, Nižetić D.
   link:
-    url: https://www.nature.com/articles/s41586-019-1408-8
-    display:  Nature 571, 541 (2019)
-  highlight: 1
-  news2:
-
-- title: "Nanofabricated tips as a platform for double-tip and device based scanning tunneling microscopy"
-  image: SmartPub.png
-  description: We introduce a platform for bringing new, device-based functionality to STM, with the goal of utilizing decades of progress in device engineering for the field of scanning probe.
-  authors: M Leeuwenhoek,  RA Norte, KM Bastiaans, Doohee Cho, I Battisti, YaM Blanter, S Gröblacher, MP Allan
-  link:
-    url: https://iopscience.iop.org/article/10.1088/1361-6528/ab1c7f/pdf
-    display: Nanotechnology 30, 335702 (2019)
-  highlight: 1
-  news2: See also our papers on the theoretical modeling of such measurements, and the paper about fabrication.
-
-- title: "Imaging doubled shot noise in a Josephson scanning tunneling microscope"
-  image: PbSpub.png
-  description: We have imaged the doubling of the current noise due to Andreev reflections in a Josephson scanning tunneling microscope.
-  authors: KM Bastiaans, D Cho, D Chatzopoulos, M Leeuwenhoek, C Koks, MP Allan
-  link:
-    url: https://journals.aps.org/prb/abstract/10.1103/PhysRevB.100.104506
-    display:  Phys. Rev. B 100, 104506 (2019)
-  highlight: 1
-  news2:
-
-- title: "Definition of design guidelines, construction and performance of an ultra-stable scanning tunneling microscope for spectroscopic imaging"
-  image: DomePub.png
-  description: Our first completely home-built STM is alive! And it has the world’s highest resonance frequency.
-  authors: I Battisti, G Verdoes, K van Oosten, KM Bastiaans, and MP Allan
-  link:
-    url: https://aip.scitation.org/doi/10.1063/1.5064442
-    display:  Rev. Sci. Instrum. 89, 123705 (2018)
-  highlight: 1
-  news2:
-
-- title: "Charge trapping and super-Poissonian noise centres in a cuprate superconductor"
-  image: Pub_BCl.png
-  description: Using our newly developed noise-spectroscopy technique we discover charge trapping in a cuprate high-temperature superconductor.
-  authors: KM Bastiaans* & D Cho*, T Benschop, I Battisti, Y Huang, MS Golden, Q Dong, Y Jin, J Zaanen, MP Allan
-  link:
-    url: https://www.nature.com/articles/s41567-018-0300-z
-    display:  Nature Physics 14, 1183 (2018)
-  highlight: 1
-  news1: <a href="https://aip.scitation.org/doi/10.1063/1.5043267">Instrument details in Rev. Sci. Instrum. 89, 093709 (2018)</a>
-  news2: See also <a href="http://www.quantumuniverse.nl/een-isolerende-supergeleider"> quantum universe </a> (in dutch), <a href="https://phys.org/news/2018-10-mysterious-insulating-phenomenon-superconductor.html"> Phys.org </a>, <a href="https://www.universiteitleiden.nl/en/news/2018/10/insulating-phenomenon-in-superconductor"> Leiden University news</a>, <a href="http://iop.uva.nl/content/news/2018/10/noise-helps-physicists-discover-insulating-phenomenon-in-superconductor.html"> UvA news<a>.
-
-- title: "Amplifier for scanning tunneling microscopy at MHz frequencies"
-  image: Fano.png
-  description: We develop, build and test a novel amplifier circuit capable of measuring the tunneling current in the MHz regime while simultaneously performing conventional STM measurements. We are looking forward to performing scanning noise spectroscopy on quantum materials!
-  authors: KM Bastiaans, T Benschop, D Chatzopoulos, D Cho, Q Dong, Y Jin, MP Allan
-  link:
-    url: https://aip.scitation.org/doi/10.1063/1.5043267
-    display:  Rev. Sci. Instrum. 89, 093709 (2018)
+    url: https://doi.org/10.1016/j.ebiom.2023.104692
+    display: 'EBioMedicine. 2023 Aug;94:104692. doi: 10.1016/j.ebiom.2023.104692. Epub 2023 Jul 12.'
   highlight: 0
-  news2:
-
-- title: "Revisiting quasiparticle scattering interference in high-temperature superconductors: the problem of narrow peaks"
-  image: dummy.png
-  description: ""
-  authors: MA Sulangi, MP Allan, J Zaanen
+  news1: ''
+  news2: ''
+  year: 2023
+  pmid: '37451904'
+- title: The Oxygen and Glucose Deprivation of Immature Cells of the Nervous System Exerts Distinct Effects on Mitochondria,
+    Mitophagy, and Autophagy, Depending on the Cells' Differentiation Stage
+  image: ''
+  description: ''
+  authors: Jagečić D, Petrović DJ, Šimunić I, Isaković J, Mitrečić D.
   link:
-    url: https://journals.aps.org/prb/abstract/10.1103/PhysRevB.96.134507
-    display:  PRB 96, 134507 (2017)
+    url: https://doi.org/10.3390/brainsci13060910
+    display: 'Brain Sci. 2023 Jun 4;13(6):910. doi: 10.3390/brainsci13060910.'
   highlight: 0
-  news2: Coverd in Superconductor Week, November 30, 2017 Vol. 31, No. 10
-
-- title: Robust procedure for creating and characterizing the atomic structure of scanning tunneling microscope tips
-  image: dummy.png
-  description: ""
-  authors: S Tewari, KM Bastiaans, MP Allan, JM van Ruitenbeek
+  news1: ''
+  news2: ''
+  year: 2023
+  pmid: '37371388'
+- title: Low-Molecular-Mass Fragments of Collagen Improve Parameters Related to Mass and Inflammation of the Adipose Tissue
+    in the Obese Rat
+  image: ''
+  description: ''
+  authors: Kalmukova O, Raksha N, Vovk T, Halenova T, Dzerzhynsky M, Mitrecic D, Savchuk O, Ostapchenko L.
   link:
-    url: http://www.beilstein-journals.org/bjnano/content/pdf/2190-4286-8-238.pdf
-    display:  Beilstein J. Nanotechnol. 8, 2389 (2017)
+    url: https://doi.org/10.17113/ftb.61.01.23.7926
+    display: 'Food Technol Biotechnol. 2023 Mar;61(1):51-63. doi: 10.17113/ftb.61.01.23.7926.'
   highlight: 0
-  news2:
-
-- title: Creating better superconductors by periodic nanopatterning
-  image: SCAUweb.jpg
-  description:
-    We  propose  an approach to transform a ‘pristine’ material into a better (meta-) superconductor by making use of modern fabrication techniques -- designing and engineering the electronic properties of thin films via periodic patterning on the nanoscale.
-  authors:
-    MP Allan, MH Fischer, O Ostojic, A Andringa
+  news1: ''
+  news2: ''
+  year: 2023
+  pmid: '37200797'
+- title: 'Mesenchymal stem cell therapy for neurological disorders: The light or the dark side of the force?'
+  image: ''
+  description: ''
+  authors: Isaković J, Šerer K, Barišić B, Mitrečić D.
   link:
-    url: https://scipost.org/SciPostPhys.3.2.010/pdf
-    display: SciPost Phys. 3, 010 (2017)
-  highlight: 1
-
-- title: Poor electronic screening in lightly doped Mott insulators observed with scanning tunneling microscopy
-  image: TIBB.png
-  description:
-    We develop a simple model to interpret STM results on lightly doped Mott insulators, and find that the effective Mott gap measured by STM correspons to the one measured with other techniques when taking into account the poor electronic screeing.
-  authors:
-    I Battisti, V Fedoseev, KM Bastiaans, A de la Torre, RS Perry, F Baumberger, MP Allan
-  link:
-    url: https://journals.aps.org/prb/abstract/10.1103/PhysRevB.95.235141
-    display: Phys. Rev. B 95, 235141, Editors' suggestion (2017)
+    url: https://doi.org/10.3389/fbioe.2023.1139359
+    display: 'Front Bioeng Biotechnol. 2023 Feb 28;11:1139359. doi: 10.3389/fbioe.2023.1139359. eCollection 2023.'
   highlight: 0
-
-- title: Universality of pseudo gap and emergent order in lightly doped Mott insulators
-  image: Mott_phase_sep.jpg
-  description:
-    We discover of electronic order, pseudo gap phase separation and an impurity-band Mott transition in an iridate compound, cuprate-style. Along the way, we gained unique knowledge on how a Mott state collapses.
-  authors:
-    I. Battisti* & K.M. Bastiaans*, V. Fedoseev, A. de la Torre, N. Iliopoulos, A. Tamai, E.C. Hunter, R.S. Perry, J. Zaanen, F. Baumberger, M.P. Allan
+  news1: ''
+  news2: ''
+  year: 2023
+  pmid: '36926687'
+- title: Critical points for optimizing long-term culture and neural differentiation capacity of rodent and human neural stem
+    cells to facilitate translation into clinical settings
+  image: ''
+  description: ''
+  authors: Radoszkiewicz K, Hribljan V, Isakovic J, Mitrecic D, Sarnowska A.
   link:
-    url: http://www.nature.com/nphys/journal/vaop/ncurrent/full/nphys3894.html
-    display: Nature Physics 13, 21 (2017)
-  highlight: 1
-  news2: See also <a href="https://www.universiteitleiden.nl/en/news/2016/09/melting-of-frozen-electrons-visualized"> Leiden University news </a> by Erik Arends, <a href="http://phys.org/news/2016-09-frozen-electrons-visualized.html"> Phys.org </a>
-
-- title: Identifying the fingerprint of antiferromagnetic spin fluctuations in iron pnictide superconductors
-  image: Pub_FP.png
-  description:
-    Both the density of states and the QPI dispersion of LiFeAs shows signatures of electron-boson coupling. Comparing these with fingerprints of different boson couplings to conclude that these signatures stem from AF spin fluctuations.
-  authors:
-    MP Allan* & Kyungmin Lee* & AW Rost*, MH Fischer, F Massee, K Kihou, C-H Lee, A Iyo, H Eisaki, T-M Chuang, AP Mackenzie, JC Davis, DJ Scalapino, E-A Kim
-  link:
-    url: http://www.nature.com/nphys/journal/v11/n2/full/nphys3187.html
-    display: Nature Physics 11, 177 (2015)
-  highlight: 1
-  news1:
-  news2: See also <a href="http://www.news.cornell.edu/stories/2015/01/high-temperature-superconductor-fingerprint-found"> Cornell Chronicle </a> by Anne Ju, <a href="http://phys.org/news/2015-01-high-temperature-superconductor-fingerprint.html"> Phys.org </a>
-
-- title: Direct evidence for a magnetic f-electron mediated Cooper pairing mechanism of heavy fermion superconductivity in CeCoIn5
-  image: dummy.png
-  description: ""
-  authors:
-    J Van Dyke, F Massee, MP Allan, JC Davis, C Petrovic, and DK Morr
-  link:
-    url: http://www.pnas.org/content/111/32/11663
-    display: PNAS 111, 11663 (2014)
+    url: https://doi.org/10.1016/j.expneurol.2023.114353
+    display: 'Exp Neurol. 2023 May;363:114353. doi: 10.1016/j.expneurol.2023.114353. Epub 2023 Feb 24.'
   highlight: 0
-  news1: <a style="color:#FF0000; text-decoration:underline" href="http://science.sciencemag.org/content/345/6203/twil">News item in Science</a>
-  news2:
-
-- title: Imaging Cooper pairing of heavy fermions in CeCoIn5
-  image: Pub_CeCoIn5.png
-  description:
-    The heavy Fermion superconductor CeCoIn5 has a d-wave gap with nodes along the (1,1) direction, as we find using QPI.
-  authors:
-    MP Allan* & F Massee*, DK Morr, J van Dyke, AW Rost, AP Mackenzie, C Petrovic, JC Davis
+  news1: ''
+  news2: ''
+  year: 2023
+  pmid: '36841464'
+- title: Human Oral Mucosa Stem Cells Increase Survival of Neurons Affected by In Vitro Anoxia and Improve Recovery of Mice
+    Affected by Stroke Through Time-limited Secretion of miR-514A-3p
+  image: ''
+  description: ''
+  authors: Stančin P, Song MS, Alajbeg I, Mitrečić D.
   link:
-    url: http://www.nature.com/nphys/journal/vaop/ncurrent/abs/nphys2671.html
-    display: Nature Physics 9, 468 (2013)
-  highlight: 1
-  news1: <a style="color:#FF0000; text-decoration:underline" href="http://www.nature.com/nphys/journal/v9/n8/full/nphys2708.html">Featured in 'News and Views' by L Taillefer</a>
-  news2: See also <a href="http://phys.org/news/2013-07-imaging-electron-pairing-simple-magnetic.html"> Phys.org</a>, <a href="http://davisgroup.lassp.cornell.edu/CeCoIn5_DoE.html">DoE headliner</a>
-
-- title: Formation of heavy d-electron quasiparticles in Sr3Ru2O7
-  image: Pub_327.png
-  description:
-    Using APRES, we find that the bands in Sr3Ru2O7 look more like in heavy fermion material than in a normal metal. We present a detailed investigation into the formation of this particular electronic  structure.
-  authors:
-    MP Allan, A Tamai, E Rozbicki, MH Fischer, J Voss, PDC King, W Meevasana, S Thirupathaiah, E Rienks, J Fink, A Tennant, RS Perry, JF Mercure, MA Wang, J Lee, CJ Fennie, E-A Kim, MJ Lawler, KM Shen, AP Mackenzie, Z-X Shen, F Baumberger
-  link:
-    url: http://iopscience.iop.org/1367-2630/15/6/063029
-    display: New Journal of Physics 15, 063029 (2013)
-  highlight: 1
-  news: <a style="color:#FF0000; text-decoration:underline" href="http://iopscience.iop.org/1367-2630/15/6/063029"> Video abstract available</a>
-
-- title: Anisotropic impurity states, quasiparticle scattering and nematic transport in underdoped Ca(Fe1−xCox)2As2
-  image: Pub_nemat2b.png
-  description:
-    We elucidate on the formation of the electronic nematic state in Co-CaFe2As2, finding that the Cobalt dopant atoms play a key role.
-  authors:
-    MP Allan, T-M Chuang, F Massee, Y Xie, N Ni, SL Bud’ko, GS Boebinger, Q Wang, DS Dessau, PC Canfield, MS Golden, JC Davis
-  highlight: 1
-  link:
-    url: http://www.nature.com/nphys/journal/v9/n4/full/nphys2544.html
-    display: Nature Physics 9, 220 (2013)
-  news2: See also <a href="http://www.techconnect.org/news/entry.html?id=243"> Tech Connect </a> by Jennifer Rocha, <a href="http://phys.org/news/2013-02-iron-based-superconductor-advances-theory.html"> Phys.org</a> by Bill Steele
-
-- title: Anisotropic energy gaps of iron-based superconductivity from intraband quasiparticle interference in LiFeAs
-  image: Pub_LiFeAs.png
-  description:
-    In contrast to earlier photoemission reports, we show that the gaps in iron based superconductors are not isotropic but modulated with angle.
-  authors:
-    MP Allan⋆ & AW Rost⋆, AP Mackenzie, Y Xie, JC Davis, K Kihou, CH Lee, A Iyo, H Eisaki, T-M Chuang
-  link:
-    url: http://www.sciencemag.org/content/336/6081/563
-    display: Science 336, 563 (2012)
-  highlight: 1
-  news2: See also <a href="http://www.news.cornell.edu/stories/2012/05/new-clues-how-iron-superconductors-work"> Cornell Cornincle </a> by Bill Steele, <a href="http://www.eurekalert.org/pub_releases/2012-05/dnl-avo050312.php"> Eureka Alert </a>
-
-- title: How Kondo-holes create intense nanoscale heavy-fermion hybridization disorder
-  image: dummy.png
-  description: ""
-  authors: MH Hamidian, AR Schmidt, IA Firmo, MP Allan, P Bradley, JD Garrett, TJ Williams, GM Luke, Y Dubi, AV Balatsky, JC Davis
-  link:
-    url: http://www.pnas.org/content/108/45/18233
-    display:  PNAS 108, 18233 (2011)
+    url: https://doi.org/10.1007/s10571-022-01276-7
+    display: 'Cell Mol Neurobiol. 2023 Jul;43(5):1975-1988. doi: 10.1007/s10571-022-01276-7. Epub 2022 Sep 9.'
   highlight: 0
-  news2:
-
-- title: Nematic electronic structure in the “parent” state of the iron-based superconductor Ca(Fe1−xCox)2As2
-  image: Pub_nemat1.png
-  description:
-    We discovered an electronic nematic in the iron based superconductor Co-CaFe2As2! This state is by now confirmed and quite well characterized  by transport, photoemission, and more SI-STM experiments.
-  authors:
-    T-M Chuang* & MP Allan*, J Lee, Y Xie, N Ni, SL Bud’ko, GS Boebinger PC Canfield, JC Davis
+  news1: ''
+  news2: ''
+  year: 2023
+  pmid: '36083390'
+- title: Diaminocyclopentane-derived O-GlcNAcase inhibitors for combating tau hyperphosphorylation in Alzheimer's disease
+  image: ''
+  description: ''
+  authors: Weber P, Mészáros Z, Jagečić D, Hribljan V, Mitrečić D, Bojarová P, Slámová K, Vrba J, Kulik N, Křen V, Stütz AE.
   link:
-    url: http://www.sciencemag.org/content/327/5962/181
-    display: Science 327, 181 (2010)
-  highlight: 1
-  news1: <a style="color:#FF0000" href="http://www.sciencemag.org/content/327/5962/155"> Featured in a ‘Perspective’ by E Fradkin &amp; SA Kivelson</a>
-  news2: See also <a  href="https://www.newscientist.com/article/dn18354-electron-spotting-could-explain-warm-superconductors/">Article on NewScientist</a> by Colin Barras
-
-- title: Heavy d-electron quasiparticle interference and real-space electronic structure of Sr3Ru2O7
-  image: Pub_hBN.png
-  description:
-    QPI in Sr327.
-  authors: Jinho Lee* & M. P. Allan*, M. A.Wang, J. Farrell, S. A. Grigera, F. Baumberger, J. C. Davis and A. P. Mackenzie
-  link:
-    url: https://www.nature.com/nphys/journal/v5/n11/full/nphys1397.html
-    display: Nature Physics 5, 800 (2009)
+    url: https://doi.org/10.1039/d2cc02712g
+    display: 'Chem Commun (Camb). 2022 Aug 4;58(63):8838-8841. doi: 10.1039/d2cc02712g.'
   highlight: 0
-
-- title: Fermi surface and van Hove singularities in the itinerant metamagnet Sr3Ru2O7
-  image: Pub_hBN.png
-  description:
-    We determine the Fermi surface of Sr327.
-  authors:
-    A Tamai, MP Allan, JF Mercure, W Meevasana, R Dunkel, DH Lu, RS Perry, AP Mackenzie, David J Singh, Z-X Shen, F Baumberger
+  news1: ''
+  news2: ''
+  year: 2022
+  pmid: '35849011'
+- title: 'Overview of Neural Tube Defects: Gene-Environment Interactions, Preventative Approaches and Future Perspectives'
+  image: ''
+  description: ''
+  authors: Isaković J, Šimunić I, Jagečić D, Hribljan V, Mitrečić D.
   link:
-    url: http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.101.026407
-    display: Phys. Rev. Lett. 101, 026407 (2008)
+    url: https://doi.org/10.3390/biomedicines10050965
+    display: 'Biomedicines. 2022 Apr 21;10(5):965. doi: 10.3390/biomedicines10050965.'
   highlight: 0
-
-- title: Tunable  self-assembly of one-dimensional nanostructures with orthogonal directions
-  image: Pub_hBN.png
-  description:
-    Hexagonal boron nitride shows fancy superstructures on the Mo(111) surface.
-  authors:
-    MP Allan, S Berner, M Corso, T Greber, J Osterwalder
+  news1: ''
+  news2: ''
+  year: 2022
+  pmid: '35625701'
+- title: 'Regenerative Neurology and Regenerative Cardiology: Shared Hurdles and Achievements'
+  image: ''
+  description: ''
+  authors: Mitrečić D, Hribljan V, Jagečić D, Isaković J, Lamberto F, Horánszky A, Zana M, Foldes G, Zavan B, Pivoriūnas A,
+    Martinez S, Mazzini L, Radenovic L, Milasin J, Chachques JC, Buzanska L, Song MS, Dinnyés A.
   link:
-    url: https://link.springer.com/article/10.1007/s11671-006-9036-2
-    display: Nanoscale Research Letters 2, 94 (2007)
-  highlight: 1
-
-- title: Photoelectron Diffraction for a Look inside Nanostructures
-  image: dummy.png
-  description: ""
-  authors:
-    J Osterwalder, A Tamai, W Auwärter; MP Allan, T Greber
-  link:
-    url: hhttp://www.ingentaconnect.com/content/scs/chimia/2006/00000060/00000011/art00013
-    display: CHIMIA 11, 759 (2006)
+    url: https://doi.org/10.3390/ijms23020855
+    display: 'Int J Mol Sci. 2022 Jan 13;23(2):855. doi: 10.3390/ijms23020855.'
   highlight: 0
+  news1: ''
+  news2: ''
+  year: 2022
+  pmid: '35055039'
+- title: 'Correction: Patient-specific Alzheimer-like pathology in trisomy 21 cerebral organoids reveals BACE2 as a gene dose-sensitive
+    AD suppressor in human brain'
+  image: ''
+  description: ''
+  authors: Alić I, Goh PA, Murray A, Portelius E, Gkanatsiou E, Gough G, Mok KY, Koschut D, Brunmeir R, Yeap YJ, O'Brien NL,
+    Groet J, Shao X, Havlicek S, Dunn NR, Kvartsberg H, Brinkmalm G, Hithersay R, Startin C, Hamburg S, Phillips M, Pervushin
+    K, Turmaine M, Wallon D, Rovelet-Lecrux A, Soininen H, Volpi E, Martin JE, Foo JN, Becker DL, Rostagno A, Ghiso J, Krsnik
+    Ž, Šimić G, Kostović I, Mitrečić D; LonDownS Consortium; Francis PT, Blennow K, Strydom A, Hardy J, Zetterberg H, Nižetić
+    D.
+  link:
+    url: https://doi.org/10.1038/s41380-021-01206-x
+    display: 'Mol Psychiatry. 2021 Oct;26(10):5789. doi: 10.1038/s41380-021-01206-x.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2021
+  pmid: '34272490'
+- title: 'Correction to: In vivo Cell Tracking Using Non-invasive Imaging of Iron Oxide-Based Particles with Particular Relevance
+    for Stem Cell-Based Treatments of Neurological and Cardiac Disease'
+  image: ''
+  description: ''
+  authors: Glover JC, Aswendt M, Boulland JL, Lojk J, Stamenković S, Andjus P, Fiori F, Hoehn M, Mitrecic D, Pavlin M, Cavalli
+    S, Frati C, Quaini F; EU COST Action 16122 (BIONECA).
+  link:
+    url: https://doi.org/10.1007/s11307-021-01590-4
+    display: 'Mol Imaging Biol. 2021 Aug;23(4):624. doi: 10.1007/s11307-021-01590-4.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2021
+  pmid: '34131884'
+- title: Patient-specific Alzheimer-like pathology in trisomy 21 cerebral organoids reveals BACE2 as a gene dose-sensitive
+    AD suppressor in human brain
+  image: ''
+  description: ''
+  authors: Alić I, Goh PA, Murray A, Portelius E, Gkanatsiou E, Gough G, Mok KY, Koschut D, Brunmeir R, Yeap YJ, O'Brien NL,
+    Groet J, Shao X, Havlicek S, Dunn NR, Kvartsberg H, Brinkmalm G, Hithersay R, Startin C, Hamburg S, Phillips M, Pervushin
+    K, Turmaine M, Wallon D, Rovelet-Lecrux A, Soininen H, Volpi E, Martin JE, Foo JN, Becker DL, Rostagno A, Ghiso J, Krsnik
+    Ž, Šimić G, Kostović I, Mitrečić D; LonDownS Consortium; Francis PT, Blennow K, Strydom A, Hardy J, Zetterberg H, Nižetić
+    D.
+  link:
+    url: https://doi.org/10.1038/s41380-020-0806-5
+    display: 'Mol Psychiatry. 2021 Oct;26(10):5766-5788. doi: 10.1038/s41380-020-0806-5. Epub 2020 Jul 10.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2021
+  pmid: '32647257'
+- title: 'Biomarker Testing: Piercing the Fog of Alzheimer''s and Related Dementia'
+  image: ''
+  description: ''
+  authors: Horgan D, Nobili F, Teunissen C, Grimmer T, Mitrecic D, Ris L, Pirtosek Z, Bernini C, Federico A, Blackburn D,
+    Logroscino G, Scarmeas N.
+  link:
+    url: https://doi.org/10.1159/000511233
+    display: 'Biomed Hub. 2020 Nov 23;5(3):19-40. doi: 10.1159/000511233. eCollection 2020 Sep-Dec.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2020
+  pmid: '33564663'
+- title: Extracellular Vesicles as Innovative Tool for Diagnosis, Regeneration and Protection against Neurological Damage
+  image: ''
+  description: ''
+  authors: Andjus P, Kosanović M, Milićević K, Gautam M, Vainio SJ, Jagečić D, Kozlova EN, Pivoriūnas A, Chachques JC, Sakaj
+    M, Brunello G, Mitrecic D, Zavan B.
+  link:
+    url: https://doi.org/10.3390/ijms21186859
+    display: 'Int J Mol Sci. 2020 Sep 18;21(18):6859. doi: 10.3390/ijms21186859.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2020
+  pmid: '32962107'
+- title: Ozone influences migration and proliferation of neural stem cells in vitro
+  image: ''
+  description: ''
+  authors: Tricarico G, Isakovic J, Song MS, Rustichelli F, Travagli V, Mitrecic D.
+  link:
+    url: https://doi.org/10.1016/j.neulet.2020.135390
+    display: 'Neurosci Lett. 2020 Nov 20;739:135390. doi: 10.1016/j.neulet.2020.135390. Epub 2020 Sep 15.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2020
+  pmid: '32947004'
+- title: Does damage to hypothalamic paraventricular nucleus underlie symptoms of ultradian rhythm disorder and an increased
+    anxiety in coronavirus disease 2019?
+  image: ''
+  description: ''
+  authors: Rosenzweig I, Mitrečić D, Petanjek Z, Duffy B, Young AH, Nesbitt AD, Morrell MJ.
+  link:
+    url: https://doi.org/10.3325/cmj.2020.61.377
+    display: 'Croat Med J. 2020 Aug 31;61(4):377-380. doi: 10.3325/cmj.2020.61.377.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2020
+  pmid: '32881437'
+- title: The innate immune toll-like-receptor-2 modulates the depressogenic and anorexiolytic neuroinflammatory response in
+    obstructive sleep apnoea
+  image: ''
+  description: ''
+  authors: Polsek D, Cash D, Veronese M, Ilic K, Wood TC, Milosevic M, Kalanj-Bognar S, Morrell MJ, Williams SCR, Gajovic
+    S, Leschziner GD, Mitrecic D, Rosenzweig I.
+  link:
+    url: https://doi.org/10.1038/s41598-020-68299-2
+    display: 'Sci Rep. 2020 Jul 10;10(1):11475. doi: 10.1038/s41598-020-68299-2.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2020
+  pmid: '32651433'
+- title: How to face the aging world - lessons from dementia research
+  image: ''
+  description: ''
+  authors: Mitrečić D, Petrović DJ, Stančin P, Isaković J, Zavan B, Tricarico G, Kujundžić Tiljak M, Di Luca M.
+  link:
+    url: https://doi.org/10.3325/cmj.2020.61.139
+    display: 'Croat Med J. 2020 Apr 30;61(2):139-146. doi: 10.3325/cmj.2020.61.139.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2020
+  pmid: '32378380'
+- title: Recent Applications of Three Dimensional Printing in Cardiovascular Medicine
+  image: ''
+  description: ''
+  authors: Gardin C, Ferroni L, Latremouille C, Chachques JC, Mitrečić D, Zavan B.
+  link:
+    url: https://doi.org/10.3390/cells9030742
+    display: 'Cells. 2020 Mar 17;9(3):742. doi: 10.3390/cells9030742.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2020
+  pmid: '32192232'
+- title: In vivo Cell Tracking Using Non-invasive Imaging of Iron Oxide-Based Particles with Particular Relevance for Stem
+    Cell-Based Treatments of Neurological and Cardiac Disease
+  image: ''
+  description: ''
+  authors: Glover JC, Aswendt M, Boulland JL, Lojk J, Stamenković S, Andjus P, Fiori F, Hoehn M, Mitrecic D, Pavlin M, Cavalli
+    S, Frati C, Quaini F; EU COST Action 16122 (BIONECA).
+  link:
+    url: https://doi.org/10.1007/s11307-019-01440-4
+    display: 'Mol Imaging Biol. 2020 Dec;22(6):1469-1488. doi: 10.1007/s11307-019-01440-4.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2020
+  pmid: '31802361'
+- title: 'Neurotoxicity of silver nanoparticles stabilized with different coating agents: In vitro response of neuronal precursor
+    cells'
+  image: ''
+  description: ''
+  authors: Pavičić I, Milić M, Pongrac IM, Brkić Ahmed L, Matijević Glavan T, Ilić K, Zapletal E, Ćurlin M, Mitrečić D, Vinković
+    Vrček I.
+  link:
+    url: https://doi.org/10.1016/j.fct.2019.110935
+    display: 'Food Chem Toxicol. 2020 Feb;136:110935. doi: 10.1016/j.fct.2019.110935. Epub 2019 Nov 3.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2020
+  pmid: '31693913'
+- title: 'Presence of ROS in Inflammatory Environment of Peri-Implantitis Tissue: In Vitro and In Vivo Human Evidence'
+  image: ''
+  description: ''
+  authors: Mijiritsky E, Ferroni L, Gardin C, Peleg O, Gultekin A, Saglanmak A, Delogu LG, Mitrecic D, Piattelli A, Tatullo
+    M, Zavan B.
+  link:
+    url: https://doi.org/10.3390/jcm9010038
+    display: 'J Clin Med. 2019 Dec 23;9(1):38. doi: 10.3390/jcm9010038.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2019
+  pmid: '31878038'
+- title: Molecular mechanisms of microglia- and astrocyte-driven neurorestoration triggered by application of electromagnetic
+    fields
+  image: ''
+  description: ''
+  authors: Isaković J, Gorup D, Mitrečić D.
+  link:
+    url: https://doi.org/10.3325/cmj.2019.60.127
+    display: 'Croat Med J. 2019 Apr 30;60(2):127-140. doi: 10.3325/cmj.2019.60.127.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2019
+  pmid: '31044584'
+- title: 'Necroptosis is one of the modalities of cell death accompanying ischemic brain stroke: from pathogenesis to therapeutic
+    possibilities'
+  image: ''
+  description: ''
+  authors: Hribljan V, Lisjak D, Petrović DJ, Mitrečić D.
+  link:
+    url: https://doi.org/10.3325/cmj.2019.60.121
+    display: 'Croat Med J. 2019 Apr 30;60(2):121-126. doi: 10.3325/cmj.2019.60.121.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2019
+  pmid: '31044583'
+- title: 'A call for unification: how to defragment the human brain, medical professions, and national strategies?'
+  image: ''
+  description: ''
+  authors: Mitrečić D, Alves-Rodrigues A, Pochet R.
+  link:
+    url: https://doi.org/10.3325/cmj.2019.60.69
+    display: 'Croat Med J. 2019 Apr 30;60(2):69-70. doi: 10.3325/cmj.2019.60.69.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2019
+  pmid: '31044577'
+- title: 'Exosome in Cardiovascular Diseases: A Complex World Full of Hope'
+  image: ''
+  description: ''
+  authors: Bellin G, Gardin C, Ferroni L, Chachques JC, Rogante M, Mitrečić D, Ferrari R, Zavan B.
+  link:
+    url: https://doi.org/10.3390/cells8020166
+    display: 'Cells. 2019 Feb 17;8(2):166. doi: 10.3390/cells8020166.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2019
+  pmid: '30781555'
+- title: Transplantation of neural stem cells in the mouse model of ischemic brain stroke and expression of genes involved
+    in programmed cell death
+  image: ''
+  description: ''
+  authors: Hribljan V, Salamon I, Đemaili A, Alić I, Mitrečić D.
+  link:
+    url: https://doi.org/10.3325/cmj.2018.59.203
+    display: 'Croat Med J. 2018 Oct 31;59(5):203-212. doi: 10.3325/cmj.2018.59.203.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2018
+  pmid: '30394012'
+- title: 'Modeling of inhomogeneous electromagnetic fields in the nervous system: a novel paradigm in understanding cell interactions,
+    disease etiology and therapy'
+  image: ''
+  description: ''
+  authors: Isakovic J, Dobbs-Dixon I, Chaudhury D, Mitrecic D.
+  link:
+    url: https://doi.org/10.1038/s41598-018-31054-9
+    display: 'Sci Rep. 2018 Aug 27;8(1):12909. doi: 10.1038/s41598-018-31054-9.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2018
+  pmid: '30150694'
+- title: Advances in stem cell therapy for amyotrophic lateral sclerosis
+  image: ''
+  description: ''
+  authors: Mazzini L, Ferrari D, Andjus PR, Buzanska L, Cantello R, De Marchi F, Gelati M, Giniatullin R, Glover JC, Grilli
+    M, Kozlova EN, Maioli M, Mitrečić D, Pivoriunas A, Sanchez-Pernaute R, Sarnowska A, Vescovi AL; BIONECA COST ACTION WG
+    Neurology.
+  link:
+    url: https://doi.org/10.1080/14712598.2018.1503248
+    display: 'Expert Opin Biol Ther. 2018 Aug;18(8):865-881. doi: 10.1080/14712598.2018.1503248.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2018
+  pmid: '30025485'
+- title: Stroke promotes survival of nearby transplanted neural stem cells by decreasing their activation of caspase 3 while
+    not affecting their differentiation
+  image: ''
+  description: ''
+  authors: Kosi N, Alić I, Salamon I, Mitrečić D.
+  link:
+    url: https://doi.org/10.1016/j.neulet.2017.12.040
+    display: 'Neurosci Lett. 2018 Feb 14;666:111-119. doi: 10.1016/j.neulet.2017.12.040. Epub 2017 Dec 24.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2018
+  pmid: '29278729'
+- title: Targeting Astrocytes for Treatment in Amyotrophic Lateral Sclerosis
+  image: ''
+  description: ''
+  authors: Peric M, Mitrecic D, Andjus PR.
+  link:
+    url: https://doi.org/10.2174/1381612823666170615110446
+    display: 'Curr Pharm Des. 2017;23(33):5037-5044. doi: 10.2174/1381612823666170615110446.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2017
+  pmid: '28619002'
+- title: Stem cells and stroke-how glowing neurons illuminate new paths
+  image: ''
+  description: ''
+  authors: Mitrečić D, Alić I, Gorup D.
+  link:
+    url: https://doi.org/10.1080/23262133.2017.1304847
+    display: 'Neurogenesis (Austin). 2017 May 16;4(1):e1304847. doi: 10.1080/23262133.2017.1304847. eCollection 2017.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2017
+  pmid: '28573149'
+- title: Murine neural crest stem cells and embryonic stem cell-derived neuron precursors survive and differentiate after
+    transplantation in a model of dorsal root avulsion
+  image: ''
+  description: ''
+  authors: Konig N, Trolle C, Kapuralin K, Adameyko I, Mitrecic D, Aldskogius H, Shortland PJ, Kozlova EN.
+  link:
+    url: https://doi.org/10.1002/term.1893
+    display: 'J Tissue Eng Regen Med. 2017 Jan;11(1):129-137. doi: 10.1002/term.1893. Epub 2014 Apr 21.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2017
+  pmid: '24753366'
+- title: Neural stem cells from mouse strain Thy1 YFP-16 are a valuable tool to monitor and evaluate neuronal differentiation
+    and morphology
+  image: ''
+  description: ''
+  authors: Alić I, Kosi N, Kapuralin K, Gorup D, Gajović S, Pochet R, Mitrečić D.
+  link:
+    url: https://doi.org/10.1016/j.neulet.2016.10.001
+    display: 'Neurosci Lett. 2016 Nov 10;634:32-41. doi: 10.1016/j.neulet.2016.10.001. Epub 2016 Oct 3.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2016
+  pmid: '27712955'
+- title: Modelling and treating amyotrophic lateral sclerosis through induced-pluripotent stem cells technology
+  image: ''
+  description: ''
+  authors: Bohl D, Pochet R, Mitrecic D, Nicaise C.
+  link:
+    url: https://doi.org/10.2174/1574888x10666150528144303
+    display: 'Curr Stem Cell Res Ther. 2016;11(4):301-12. doi: 10.2174/1574888x10666150528144303.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2016
+  pmid: '26018231'
+- title: 'Translation of the focus toward excellence in translational science: comment on "TDP-43 Repression of Nonconserved
+    Cryptic Exons is Compromised in ALS-FTD"'
+  image: ''
+  description: ''
+  authors: Pochet R, Nicaise C, Mitrečić D.
+  link:
+    url: https://doi.org/10.3325/cmj.2015.56.493
+    display: 'Croat Med J. 2015 Oct;56(5):493-5. doi: 10.3325/cmj.2015.56.493.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2015
+  pmid: '26526887'
+- title: STAM2, a member of the endosome-associated complex ESCRT-0 is highly expressed in neurons
+  image: ''
+  description: ''
+  authors: Kapuralin K, Ćurlin M, Mitrečić D, Kosi N, Schwarzer C, Glavan G, Gajović S.
+  link:
+    url: https://doi.org/10.1016/j.mcn.2015.06.009
+    display: 'Mol Cell Neurosci. 2015 Jul;67:104-15. doi: 10.1016/j.mcn.2015.06.009. Epub 2015 Jun 20.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2015
+  pmid: '26101075'
+- title: Increased expression and colocalization of GAP43 and CASP3 after brain ischemic lesion in mouse
+  image: ''
+  description: ''
+  authors: Gorup D, Bohaček I, Miličević T, Pochet R, Mitrečić D, Križ J, Gajović S.
+  link:
+    url: https://doi.org/10.1016/j.neulet.2015.04.042
+    display: 'Neurosci Lett. 2015 Jun 15;597:176-82. doi: 10.1016/j.neulet.2015.04.042. Epub 2015 Apr 27.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2015
+  pmid: '25929184'
+- title: Transplantation of stem cell-derived astrocytes for the treatment of amyotrophic lateral sclerosis and spinal cord
+    injury
+  image: ''
+  description: ''
+  authors: Nicaise C, Mitrecic D, Falnikar A, Lepore AC.
+  link:
+    url: https://doi.org/10.4252/wjsc.v7.i2.380
+    display: 'World J Stem Cells. 2015 Mar 26;7(2):380-98. doi: 10.4252/wjsc.v7.i2.380.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2015
+  pmid: '25815122'
+- title: Nop2 is expressed during proliferation of neural stem cells and in adult mouse and human brain
+  image: ''
+  description: ''
+  authors: Kosi N, Alić I, Kolačević M, Vrsaljko N, Jovanov Milošević N, Sobol M, Philimonenko A, Hozák P, Gajović S, Pochet
+    R, Mitrečić D.
+  link:
+    url: https://doi.org/10.1016/j.brainres.2014.11.040
+    display: 'Brain Res. 2015 Feb 9;1597:65-76. doi: 10.1016/j.brainres.2014.11.040. Epub 2014 Dec 4.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2015
+  pmid: '25481415'
+- title: 'Science and art in the 21st century: on a way toward the unification'
+  image: ''
+  description: ''
+  authors: Mitrečić D, Rustichelli F.
+  link:
+    url: https://doi.org/10.3325/cmj.2014.55.542
+    display: 'Croat Med J. 2014 Oct;55(5):542-4. doi: 10.3325/cmj.2014.55.542.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2014
+  pmid: '25358888'
+- title: How Croatian patients suffering from amyotrophic lateral sclerosis have been turned into medical tourists - a comment
+    on a medical and social phenomenon
+  image: ''
+  description: ''
+  authors: Mitrečić D, Bilić E, Gajović S.
+  link:
+    url: https://doi.org/10.3325/cmj.2014.55.443
+    display: 'Croat Med J. 2014 Oct;55(5):443-5. doi: 10.3325/cmj.2014.55.443.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2014
+  pmid: '25358876'
+- title: Genetically modified stem cells for the treatment of neurological diseases
+  image: ''
+  description: ''
+  authors: Mitrecic D, Nicaise C, Klimaschewski L, Gajovic S, Bohl D, Pochet R.
+  link:
+    url: https://doi.org/10.2741/449
+    display: 'Front Biosci (Elite Ed). 2012 Jan 1;4(3):1170-81. doi: 10.2741/449.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2012
+  pmid: '22201944'
+- title: 'Current advances in intravascular administration of stem cells for neurological diseases: a new dose of rejuvenation
+    injected'
+  image: ''
+  description: ''
+  authors: Mitrečić D.
+  link:
+    url: https://doi.org/10.1089/rej.2011.1209
+    display: 'Rejuvenation Res. 2011 Oct;14(5):553-5. doi: 10.1089/rej.2011.1209. Epub 2011 Sep 27.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2011
+  pmid: '21951133'
+- title: 'Detection of human papillomaviruses type 16, 18 and 33 in bronchial aspirates of lung carcinoma patients by polymerase
+    chain reaction: a study of 84 cases in Croatia'
+  image: ''
+  description: ''
+  authors: Branica BV, Smojver-Jezek S, Juros Z, Grgić S, Srpak N, Mitrecić D, Gajović S.
+  link:
+    url: https://pubmed.ncbi.nlm.nih.gov/20432745/
+    display: Coll Antropol. 2010 Mar;34(1):159-62.
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2010
+  pmid: '20432745'
+- title: Distribution, differentiation, and survival of intravenously administered neural stem cells in a rat model of amyotrophic
+    lateral sclerosis
+  image: ''
+  description: ''
+  authors: Mitrecić D, Nicaise C, Gajović S, Pochet R.
+  link:
+    url: https://doi.org/10.3727/096368910X498269
+    display: 'Cell Transplant. 2010;19(5):537-48. doi: 10.3727/096368910X498269. Epub 2010 Mar 26.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2010
+  pmid: '20350352'
+- title: The mouse gene Noto is expressed in the tail bud and essential for its morphogenesis
+  image: ''
+  description: ''
+  authors: Zizic Mitrecic M, Mitrecic D, Pochet R, Kostovic-Knezevic L, Gajovic S.
+  link:
+    url: https://doi.org/10.1159/000291015
+    display: 'Cells Tissues Organs. 2010;192(2):85-92. doi: 10.1159/000291015. Epub 2010 Feb 27.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2010
+  pmid: '20197654'
+- title: 'Toward the treatments with neural stem cells: experiences from amyotrophic lateral sclerosis'
+  image: ''
+  description: ''
+  authors: Mitrecić D, Gajović S, Pochet R.
+  link:
+    url: https://doi.org/10.1002/ar.20971
+    display: 'Anat Rec (Hoboken). 2009 Dec;292(12):1962-7. doi: 10.1002/ar.20971.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2009
+  pmid: '19943351'
+- title: 'In vivo morphological changes in animal models of amyotrophic lateral sclerosis and Alzheimer''s-like disease: MRI
+    approach'
+  image: ''
+  description: ''
+  authors: Andjus PR, Bataveljić D, Vanhoutte G, Mitrecic D, Pizzolante F, Djogo N, Nicaise C, Gankam Kengne F, Gangitano
+    C, Michetti F, van der Linden A, Pochet R, Bacić G.
+  link:
+    url: https://doi.org/10.1002/ar.20995
+    display: 'Anat Rec (Hoboken). 2009 Dec;292(12):1882-92. doi: 10.1002/ar.20995.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2009
+  pmid: '19943341'
+- title: PCR-quality DNA isolation from human bronchial aspirates and buccal and eyelid swabs by a simple procedure based
+    on alkaline lysis
+  image: ''
+  description: ''
+  authors: Vrabec Branica B, Mitrecić D, Grgić S, Smojver Jezek S, Chalfe N, Gajović S.
+  link:
+    url: https://doi.org/10.1089/gtmb.2009.0066
+    display: 'Genet Test Mol Biomarkers. 2009 Dec;13(6):799-802. doi: 10.1089/gtmb.2009.0066.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2009
+  pmid: '19811097'
+- title: Impaired blood-brain and blood-spinal cord barriers in mutant SOD1-linked ALS rat
+  image: ''
+  description: ''
+  authors: Nicaise C, Mitrecic D, Demetter P, De Decker R, Authelet M, Boom A, Pochet R.
+  link:
+    url: https://doi.org/10.1016/j.brainres.2009.09.018
+    display: 'Brain Res. 2009 Dec 8;1301:152-62. doi: 10.1016/j.brainres.2009.09.018. Epub 2009 Sep 11.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2009
+  pmid: '19748495'
+- title: Nucleolar protein 1 (Nol1) expression in the mouse brain
+  image: ''
+  description: ''
+  authors: Mitrecić D, Malnar T, Gajović S.
+  link:
+    url: https://pubmed.ncbi.nlm.nih.gov/18405070/
+    display: Coll Antropol. 2008 Jan;32 Suppl 1:123-6.
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2008
+  pmid: '18405070'
+- title: Expression pattern and functional analysis of mouse Stam2 in the olfactory system
+  image: ''
+  description: ''
+  authors: Furić Cunko V, Mitrecić D, Mavrić S, Gajović S.
+  link:
+    url: https://pubmed.ncbi.nlm.nih.gov/18405059/
+    display: Coll Antropol. 2008 Jan;32 Suppl 1:59-63.
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2008
+  pmid: '18405059'
+- title: 'Mice genotyping using buccal swab samples: an improved method'
+  image: ''
+  description: ''
+  authors: Mitrecić D, Mavrić S, Branica BV, Gajović S.
+  link:
+    url: https://doi.org/10.1007/s10528-007-9133-7
+    display: 'Biochem Genet. 2008 Apr;46(3-4):105-12. doi: 10.1007/s10528-007-9133-7. Epub 2008 Jan 23.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2008
+  pmid: '18213515'
+- title: PCR-based identification of short deletion/insertions and single nucleotide substitutions in genotyping of splotch
+    (Pax3sp) and truncate (Nototc) mouse mutants
+  image: ''
+  description: ''
+  authors: Mitrecić D, Mavrić S, Gajović S.
+  link:
+    url: https://doi.org/10.1016/j.mcp.2007.10.003
+    display: 'Mol Cell Probes. 2008 Apr;22(2):110-4. doi: 10.1016/j.mcp.2007.10.003. Epub 2007 Nov 26.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2008
+  pmid: '18042345'
+- title: Unexpected rescue of alpha-synuclein and multimerin1 deletion in C57BL/6JOlaHsd mice by beta-adducin knockout
+  image: ''
+  description: ''
+  authors: Gajović S, Mitrecić D, Augustincić L, Iaconcig A, Muro AF.
+  link:
+    url: https://doi.org/10.1007/s11248-006-0003-6
+    display: 'Transgenic Res. 2006 Apr;15(2):255-9. doi: 10.1007/s11248-006-0003-6.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2006
+  pmid: '16604465'
+- title: An improved method for determination of gene copy numbers in transgenic mice by serial dilution curves obtained by
+    real-time quantitative PCR assay
+  image: ''
+  description: ''
+  authors: Mitrecić D, Huzak M, Curlin M, Gajović S.
+  link:
+    url: https://doi.org/10.1016/j.jbbm.2005.05.006
+    display: 'J Biochem Biophys Methods. 2005 Aug 31;64(2):83-98. doi: 10.1016/j.jbbm.2005.05.006.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2005
+  pmid: '15985294'
+- title: Morphological features of tail bud development in truncate mouse mutants
+  image: ''
+  description: ''
+  authors: Mitrecić D, Kostović-Knezević L, Gajović S.
+  link:
+    url: https://doi.org/10.1159/000081090
+    display: 'Cells Tissues Organs. 2004;178(1):23-32. doi: 10.1159/000081090.'
+  highlight: 0
+  news1: ''
+  news2: ''
+  year: 2004
+  pmid: '15550757'
