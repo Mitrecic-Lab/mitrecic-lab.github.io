@@ -1,4 +1,3 @@
-
 ---
 title: "Mitrecic Lab - Research"
 layout: textlay
